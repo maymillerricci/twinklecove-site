@@ -143,6 +143,11 @@ main {
   padding-top: 48px;
 }
 
+.brand-heading {
+  margin: 0;
+  font: inherit;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
