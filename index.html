@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twinklecove: cozy, playful tools and games, made by May</title>
+  <meta name="description" content="Cozy, playful tools and games, made by May.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Quicksand:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <span class="twinkle" style="top: 34px; left: 8%; animation-delay: 0s"></span>
+    <span class="twinkle" style="top: 18px; left: 46%; animation-delay: 1.3s"></span>
+    <span class="twinkle" style="top: 120px; left: 62%; animation-delay: 2.6s"></span>
+    <span class="twinkle" style="top: 60px; left: 88%; animation-delay: 0.7s"></span>
+    <span class="twinkle" style="top: 230px; left: 4%; animation-delay: 3.4s"></span>
+    <span class="twinkle" style="top: 300px; left: 95%; animation-delay: 1.9s"></span>
+    <span class="twinkle" style="top: 170px; left: 78%; animation-delay: 4.1s"></span>
+    <span class="twinkle twinkle-wide" style="top: 150px; left: 30%; animation-delay: 2.2s"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="/">
+      <img class="brand-logo" src="images/logo.svg" alt="">
+      <span class="brand-name">Twinklecove</span>
+    </a>
+    <p class="tagline">Cozy, playful tools and games, made by May.</p>
+  </header>
+
+  <main>
+    <section class="shelf" aria-label="Tools and games">
+      <div class="features">
+        <a class="feature" href="https://sageberry.twinklecove.com/">
+          <img class="feature-art" src="images/sageberry-meadow.webp" alt="A felt meadow world map with numbered levels along a winding trail, leading to a hot air balloon">
+          <div class="feature-body">
+            <span class="badge">Coming soon</span>
+            <h3 class="feature-name">Sageberry</h3>
+            <p class="feature-text">A trivia game set in little illustrated worlds. Journey along the trail and try to name everything on each list, learning as you go.</p>
+            <span class="feature-link">Join the waitlist ↗</span>
+          </div>
+        </a>
+        <a class="feature" href="https://miralumia.twinklecove.com/">
+          <img class="feature-art" src="images/star-window.webp" alt="A stained-glass window of a night sky over the sea, with a crescent moon, a rainbow and some of its stars lit up">
+          <div class="feature-body">
+            <span class="badge">Coming soon</span>
+            <h3 class="feature-name">Miralumia</h3>
+            <p class="feature-text">A to-do list with a stained-glass twist: pick one main thing each day, and finish it to light up a piece of this month's window.</p>
+            <span class="feature-link">Join the waitlist ↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="shelf shelf-crochet">
+      <div class="shelf-intro">
+        <h2 class="shelf-pill">Over in crochet land</h2>
+        <p class="shelf-note">Tools for crocheters and knitters, from <a href="https://maymayscrochets.com/">May May's Crochets ↗</a></p>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="https://counter.maymayscrochets.com/?utm_source=twinklecove">
+          <div class="tile-art tint-wall"><img src="images/row-counter.svg" alt=""></div>
+          <div class="tile-body">
+            <h3 class="tile-name">Row Counter</h3>
+            <p class="tile-text">A free, lightweight row and stitch counter for crochet and knitting.</p>
+            <span class="tile-link">Open the counter ↗</span>
+          </div>
+        </a>
+        <a class="tile" href="https://stitchhaven.maymayscrochets.com/?utm_source=twinklecove">
+          <div class="tile-art tile-scene"><img src="images/stitch-haven-room.webp" alt=""></div>
+          <div class="tile-body">
+            <h3 class="tile-name">Stitch Haven</h3>
+            <p class="tile-text">Organize your patterns and track your projects, with row and stitch counters built in.</p>
+            <span class="tile-link">Visit Stitch Haven ↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="cove" aria-hidden="true"></div>
+
+  <script>
+    const root = document.documentElement;
+    const matchOverscroll = () => {
+      root.classList.toggle("near-bottom", window.scrollY + window.innerHeight / 2 > root.scrollHeight / 2);
+    };
+    window.addEventListener("scroll", matchOverscroll, {passive: true});
+    matchOverscroll();
+  </script>
+</body>
+</html>
