@@ -364,6 +364,15 @@ main {
   background: var(--tint-wall);
 }
 
+.tiles-timers {
+  margin-top: 24px;
+}
+
+.tiles-timers .tile {
+  border: 1px solid var(--cove-line);
+  box-shadow: 0 10px 30px rgba(35, 29, 110, 0.12);
+}
+
 .tile-body {
   align-self: center;
   padding: 14px 18px 18px;
